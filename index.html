@@ -1,0 +1,1113 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Libra Bali Vacation — Padangbai Harbor Taxi &amp; Fast Boat Tickets</title>
+  <meta name="description" content="Libra Bali Vacation based at Padangbai Harbor, Karangasem, Bali. Private AC cars for two-way transfers across Bali plus Fast Boat & Ferry tickets to Gili, Lombok & Nusa Penida." />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configure custom maritime & warm coastal palette for Libra Bali Vacation
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oceanDeep: '#0A2540',
+            oceanMid: '#123C69',
+            tealMarine: '#0D9488',
+            tealDark: '#0F766E',
+            sandIvory: '#FAF8F5',
+            sandWarm: '#F1EDE6',
+            amberHarbor: '#D97706',
+            slateInk: '#1E293B',
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Gentle floating motion for quick WhatsApp button */
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+    .wa-float {
+      animation: floatGentle 3.2s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-sandIvory text-slateInk font-sans antialiased selection:bg-tealMarine selection:text-white">
+
+  <!-- ==================== 1. STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between py-3 gap-2">
+
+        <!-- Brand Logo & Harbor Base -->
+        <a href="#" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-2xl bg-oceanDeep text-white flex items-center justify-center shrink-0 shadow-xs group-hover:bg-tealMarine transition-colors">
+            <!-- Anchor & Wave SVG -->
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <circle cx="12" cy="5" r="3"></circle>
+              <line x1="12" y1="22" x2="12" y2="8"></line>
+              <path d="M5 12H2a10 10 0 0 0 20 0h-3"></path>
+            </svg>
+          </div>
+          <div class="truncate">
+            <span class="font-display font-extrabold text-base sm:text-lg text-oceanDeep block leading-tight truncate">Libra Bali Vacation</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-tealMarine block truncate" data-i18n="nav_sub">Padangbai Harbor • Private AC Cars</span>
+          </div>
+        </a>
+
+        <!-- Desktop Section Links -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+          <a href="#taxi-rates" class="hover:text-oceanDeep transition-colors" data-i18n="nav_taxi">Harbor Taxi Rates</a>
+          <a href="#boat-tickets" class="hover:text-oceanDeep transition-colors" data-i18n="nav_boats">Fast Boat &amp; Ferry</a>
+          <a href="#how-it-works" class="hover:text-oceanDeep transition-colors" data-i18n="nav_how">How It Works</a>
+        </nav>
+
+        <!-- Language Switcher + WhatsApp CTA -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <!-- EN / ID Toggle -->
+          <div class="inline-flex items-center rounded-full bg-sandWarm p-1 border border-slate-200" role="group" aria-label="Language Toggle">
+            <button id="btn-en" type="button" onclick="setLanguage('en')" class="px-2.5 sm:px-3 py-1 rounded-full text-xs font-extrabold transition-all bg-oceanDeep text-white shadow-xs">
+              EN
+            </button>
+            <button id="btn-id" type="button" onclick="setLanguage('id')" class="px-2.5 sm:px-3 py-1 rounded-full text-xs font-extrabold transition-all text-slate-600 hover:text-oceanDeep">
+              ID
+            </button>
+          </div>
+
+          <!-- Header WhatsApp Button -->
+          <button type="button" onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'Ubud Central — IDR 450.000 / car')" class="inline-flex items-center gap-2 bg-oceanDeep hover:bg-oceanMid text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2.5 rounded-full shadow-xs transition-colors">
+            <svg class="w-4 h-4 text-[#25D366] fill-current" viewBox="0 0 24 24">
+              <path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 005.76 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.45-4.44 9.88-9.9 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+            </svg>
+            <span class="hidden sm:inline">+62 878-6517-5592</span>
+            <span class="sm:hidden">WA</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section class="relative bg-gradient-to-br from-oceanDeep via-oceanMid to-oceanDeep text-white overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-tealMarine/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-amberHarbor/15 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-teal-200 text-xs font-bold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-[#25D366] animate-ping"></span>
+            <span data-i18n="hero_badge">Padangbai Harbor Base • Private AC Cars Ready</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.15] tracking-tight" data-i18n="hero_title">
+            Padangbai Harbor Private Taxi &amp; Fast Boat Tickets
+          </h1>
+
+          <p class="text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed max-w-2xl" data-i18n="hero_desc">
+            Direct two-way private car transfers between Padangbai Harbor and all major destinations across Bali—plus fast, reliable Fast Boat &amp; Ferry ticket bookings to Gili Islands, Lombok, and Nusa Penida.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="#taxi-rates" class="inline-flex items-center justify-center gap-2.5 bg-tealMarine hover:bg-tealDark text-white font-bold px-6 py-4 rounded-2xl shadow-lg shadow-black/20 transition-all text-sm sm:text-base">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 17h14M6 12l1.5-4.5A2 2 0 019.4 6h5.2a2 2 0 011.9 1.5L18 12M4 12h16v5a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H7v1a1 1 0 01-1 1H5a1 1 0 01-1-1v-5z"></path>
+              </svg>
+              <span data-i18n="cta_taxi">View Harbor Taxi Rates</span>
+            </a>
+
+            <a href="#boat-tickets" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-sandWarm text-oceanDeep font-bold px-6 py-4 rounded-2xl shadow-md transition-all text-sm sm:text-base">
+              <svg class="w-5 h-5 text-tealMarine" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l2-7h14l2 7M5 10V6a1 1 0 011-1h12a1 1 0 011 1v4M2 20c2 1 4 1 6 0s4-1 6 0 4 1 6 0"></path>
+              </svg>
+              <span data-i18n="cta_boat">Fast Boat &amp; Ferry Tickets</span>
+            </a>
+          </div>
+
+          <!-- 3 Key Pillars -->
+          <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-semibold text-slate-200">
+            <div class="flex items-center gap-2 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10">
+              <span class="text-teal-300 font-extrabold">✓</span>
+              <span data-i18n="pillar_1">Private AC Cars at Port</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10">
+              <span class="text-teal-300 font-extrabold">✓</span>
+              <span data-i18n="pillar_2">Two-Way Bali Transfers</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10">
+              <span class="text-teal-300 font-extrabold">✓</span>
+              <span data-i18n="pillar_3">Gili, Lombok &amp; Penida Boats</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Dispatch Summary Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slateInk rounded-3xl p-6 sm:p-7 shadow-2xl border border-white/20 space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-tealMarine" data-i18n="disp_tag">Padangbai Port Dispatch</span>
+                <h2 class="font-display text-lg sm:text-xl font-extrabold text-oceanDeep" data-i18n="disp_title">Direct Pier Pickup &amp; Drop-off</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold" data-i18n="disp_status">● Ready Daily</span>
+            </div>
+
+            <div class="space-y-3 text-sm">
+              <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-sandIvory border border-slate-200/70">
+                <span class="text-xl leading-none">🚕</span>
+                <div>
+                  <p class="font-bold text-oceanDeep" data-i18n="disp_box1_t">Padangbai ↔ All Bali Areas</p>
+                  <p class="text-xs text-slate-600 mt-0.5" data-i18n="disp_box1_d">Ubud, Airport (DPS), Kuta, Legian, Jimbaran, Seminyak, Canggu, Uluwatu &amp; all Bali.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-sandIvory border border-slate-200/70">
+                <span class="text-xl leading-none">🚤</span>
+                <div>
+                  <p class="font-bold text-oceanDeep" data-i18n="disp_box2_t">Fast Boat &amp; Public Ferry</p>
+                  <p class="text-xs text-slate-600 mt-0.5" data-i18n="disp_box2_d">Gili Trawangan, Gili Air, Gili Meno, Bangsal, Nusa Penida &amp; Lembar Ferry.</p>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" onclick="openBookingModal('Combo Taxi + Boat Ticket', 'From Padangbai Harbor', 'Combo: Harbor Taxi + Boat Ticket')" class="w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 shadow-sm">
+              <span data-i18n="disp_btn">Instant Booking via WhatsApp</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SECTION 1: TWO-WAY PRIVATE TAXI RATES ==================== -->
+  <section id="taxi-rates" class="py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+      <!-- Section Header -->
+      <div class="max-w-3xl mb-8 sm:mb-10 space-y-2.5">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-tealMarine" data-i18n="sec1_eyebrow">
+          Private AC Cars • Two-Way Harbor Transfers
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-oceanDeep" data-i18n="sec1_title">
+          Private Taxi Rates (Padangbai ↔ Bali Areas)
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="sec1_desc">
+          Valid for either direction: arriving at Padangbai Pier to your hotel/airport, or pickup from your hotel/airport straight to Padangbai Harbor. Price is per private AC car (one-way).
+        </p>
+      </div>
+
+      <!-- Mandatory Tax & Retribution Notice Banner -->
+      <div class="mb-8 rounded-2xl bg-amber-50 border border-amber-300/90 px-4 py-3.5 sm:px-5 sm:py-4 flex items-start gap-3">
+        <span class="text-amberHarbor text-lg leading-none mt-0.5">⚠️</span>
+        <p class="text-xs sm:text-sm font-semibold text-amber-950 leading-relaxed" data-i18n="tax_notice">
+          Note: Prices above exclude local harbor tax / regional retribution (Belum termasuk tax / retribusi daerah).
+        </p>
+      </div>
+
+      <!-- 6 Taxi Route Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1: Ubud Central -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-tealMarine/10 text-tealDark text-xs font-bold" data-i18n="badge_twoway">Two-Way • Per Car</span>
+              <span class="text-xs font-medium text-slate-500" data-i18n="car_cap">Private AC Car + Luggage</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="r1_title">
+                Padangbai ↔ Ubud Central
+              </h3>
+              <p class="text-xs text-slate-500 mt-1" data-i18n="r1_sub">Direct door-to-pier • Central Ubud hotels &amp; villas</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100">
+              <span class="text-xs text-slate-500 block" data-i18n="one_way_car">One-way private car</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-2xl font-extrabold text-oceanDeep">IDR 450.000</span>
+                <span class="text-xs font-semibold text-slate-500" data-i18n="per_car">/ car</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'Ubud Central — IDR 450.000 / car')" class="mt-6 w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors flex items-center justify-center gap-2">
+            <span data-i18n="btn_book_taxi">Book Taxi</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Card 2: North of Ubud -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-tealMarine/10 text-tealDark text-xs font-bold" data-i18n="badge_twoway">Two-Way • Per Car</span>
+              <span class="text-xs font-medium text-slate-500" data-i18n="car_cap">Private AC Car + Luggage</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="r2_title">
+                Padangbai ↔ North of Ubud
+              </h3>
+              <p class="text-xs text-slate-500 mt-1" data-i18n="r2_sub">Tegallalang, Payangan, Sebatu &amp; Kedewatan resorts</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100">
+              <span class="text-xs text-slate-500 block" data-i18n="one_way_car">One-way private car</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-2xl font-extrabold text-oceanDeep">IDR 500.000</span>
+                <span class="text-xs font-semibold text-slate-500" data-i18n="per_car">/ car</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'North of Ubud (Tegallalang / Payangan / Sebatu) — IDR 500.000 / car')" class="mt-6 w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors flex items-center justify-center gap-2">
+            <span data-i18n="btn_book_taxi">Book Taxi</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Card 3: Airport (DPS), Jimbaran, Legian & Kuta -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold" data-i18n="badge_popular">Popular • Two-Way</span>
+              <span class="text-xs font-medium text-slate-500" data-i18n="car_cap">Private AC Car + Luggage</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="r3_title">
+                Padangbai ↔ Airport (DPS), Jimbaran, Legian &amp; Kuta
+              </h3>
+              <p class="text-xs text-slate-500 mt-1" data-i18n="r3_sub">Direct Ngurah Rai Airport terminals &amp; South Bali hotels</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100">
+              <span class="text-xs text-slate-500 block" data-i18n="one_way_car">One-way private car</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-2xl font-extrabold text-oceanDeep">IDR 550.000</span>
+                <span class="text-xs font-semibold text-slate-500" data-i18n="per_car">/ car</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'Airport (DPS), Jimbaran, Legian & Kuta — IDR 550.000 / car')" class="mt-6 w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors flex items-center justify-center gap-2">
+            <span data-i18n="btn_book_taxi">Book Taxi</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Card 4: Seminyak & Canggu -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-tealMarine/10 text-tealDark text-xs font-bold" data-i18n="badge_twoway">Two-Way • Per Car</span>
+              <span class="text-xs font-medium text-slate-500" data-i18n="car_cap">Private AC Car + Luggage</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="r4_title">
+                Padangbai ↔ Seminyak &amp; Canggu
+              </h3>
+              <p class="text-xs text-slate-500 mt-1" data-i18n="r4_sub">Includes Kerobokan, Petitenget, Berawa, Batu Bolong &amp; Pererenan</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100">
+              <span class="text-xs text-slate-500 block" data-i18n="one_way_car">One-way private car</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-2xl font-extrabold text-oceanDeep">IDR 600.000</span>
+                <span class="text-xs font-semibold text-slate-500" data-i18n="per_car">/ car</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'Seminyak & Canggu — IDR 600.000 / car')" class="mt-6 w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors flex items-center justify-center gap-2">
+            <span data-i18n="btn_book_taxi">Book Taxi</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Card 5: Uluwatu / Pecatu / Bingin -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-tealMarine/10 text-tealDark text-xs font-bold" data-i18n="badge_twoway">Two-Way • Per Car</span>
+              <span class="text-xs font-medium text-slate-500" data-i18n="car_cap">Private AC Car + Luggage</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="r5_title">
+                Padangbai ↔ Uluwatu / Pecatu / Bingin
+              </h3>
+              <p class="text-xs text-slate-500 mt-1" data-i18n="r5_sub">South Bukit Peninsula, Padang-Padang, Balangan &amp; Ungasan</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100">
+              <span class="text-xs text-slate-500 block" data-i18n="one_way_car">One-way private car</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-2xl font-extrabold text-oceanDeep">IDR 750.000</span>
+                <span class="text-xs font-semibold text-slate-500" data-i18n="per_car">/ car</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'Uluwatu / Pecatu / Bingin — IDR 750.000 / car')" class="mt-6 w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors flex items-center justify-center gap-2">
+            <span data-i18n="btn_book_taxi">Book Taxi</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Card 6: Other Bali Areas -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold" data-i18n="badge_custom">All Bali • Custom</span>
+              <span class="text-xs font-medium text-slate-500" data-i18n="car_cap">Private AC Car + Luggage</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="r6_title">
+                Padangbai ↔ Other Bali Areas
+              </h3>
+              <p class="text-xs text-slate-500 mt-1" data-i18n="r6_sub">Sanur, Candidasa, Amed, Tulamben, Lovina, Kintamani &amp; Gilimanuk</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100">
+              <span class="text-xs text-slate-500 block" data-i18n="custom_lbl">Direct harbor rate</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-xl font-extrabold text-tealMarine" data-i18n="r6_price">Custom Quote via WhatsApp</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'Other Bali Areas (Sanur / Candidasa / Amed / Lovina) — Custom Quote')" class="mt-6 w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors flex items-center justify-center gap-2">
+            <span data-i18n="btn_quote">Ask Rate via WhatsApp</span>
+            <span>→</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. SECTION 2: FAST BOAT & FERRY TICKETS ==================== -->
+  <section id="boat-tickets" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+      <!-- Section Header -->
+      <div class="max-w-3xl mb-8 sm:mb-10 space-y-2.5">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-tealMarine" data-i18n="sec2_eyebrow">
+          Padangbai Harbor Ticket Desk
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-oceanDeep" data-i18n="sec2_title">
+          Fast Boat &amp; Ferry Tickets (From / To Padangbai)
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="sec2_desc">
+          Book your sea crossing directly through our Padangbai team. Message us on WhatsApp to confirm departure times, live seat availability, and optional pier pickup/drop-off.
+        </p>
+      </div>
+
+      <!-- Mandatory Tax Notice -->
+      <div class="mb-8 rounded-2xl bg-amber-50 border border-amber-300/90 px-4 py-3.5 sm:px-5 sm:py-4 flex items-start gap-3">
+        <span class="text-amberHarbor text-lg leading-none mt-0.5">⚠️</span>
+        <p class="text-xs sm:text-sm font-semibold text-amber-950 leading-relaxed" data-i18n="tax_notice">
+          Note: Prices above exclude local harbor tax / regional retribution (Belum termasuk tax / retribusi daerah).
+        </p>
+      </div>
+
+      <!-- 3 Boat Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+        <!-- Boat Card 1: Gili Islands & Bangsal Lombok -->
+        <div class="rounded-3xl bg-sandIvory p-6 border border-slate-200/90 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="w-11 h-11 rounded-2xl bg-oceanDeep text-white flex items-center justify-center text-xl">🚤</span>
+              <span class="px-3 py-1 rounded-full bg-white text-oceanDeep text-xs font-bold border border-slate-200" data-i18n="b1_tag">Fast Boat • Daily</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="b1_title">
+                Fast Boat: Padangbai ↔ Gili Islands &amp; Bangsal (Lombok)
+              </h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="b1_desc">
+                Direct fast boat crossings between Padangbai Harbor and Gili Trawangan, Gili Air, Gili Meno, or Bangsal Harbor (Lombok).
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-200/80">
+              <span class="text-xs text-slate-500 block" data-i18n="ticket_rate">One-way ticket</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-2xl font-extrabold text-oceanDeep">IDR 400.000</span>
+                <span class="text-xs font-semibold text-slate-500" data-i18n="per_person">/ person</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Boat Ticket', 'From Padangbai Harbor', 'Fast Boat Padangbai <-> Gili Islands & Bangsal Lombok — IDR 400.000 / person')" class="w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors">
+            <span data-i18n="btn_book_boat">Book Boat Ticket →</span>
+          </button>
+        </div>
+
+        <!-- Boat Card 2: Nusa Penida -->
+        <div class="rounded-3xl bg-sandIvory p-6 border border-slate-200/90 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="w-11 h-11 rounded-2xl bg-oceanDeep text-white flex items-center justify-center text-xl">🏝️</span>
+              <span class="px-3 py-1 rounded-full bg-white text-oceanDeep text-xs font-bold border border-slate-200" data-i18n="b2_tag">Fast Boat • Daily</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="b2_title">
+                Fast Boat: Padangbai ↔ Nusa Penida
+              </h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="b2_desc">
+                Convenient fast boat crossing connecting Padangbai Harbor and Nusa Penida—ideal for travelers coming from East Bali or Gili/Lombok.
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-200/80">
+              <span class="text-xs text-slate-500 block" data-i18n="ticket_rate">One-way ticket</span>
+              <div class="flex items-baseline gap-1.5 mt-0.5">
+                <span class="text-2xl font-extrabold text-oceanDeep">IDR 350.000</span>
+                <span class="text-xs font-semibold text-slate-500" data-i18n="per_person">/ person</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Boat Ticket', 'From Padangbai Harbor', 'Fast Boat Padangbai <-> Nusa Penida — IDR 350.000 / person')" class="w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors">
+            <span data-i18n="btn_book_boat">Book Boat Ticket →</span>
+          </button>
+        </div>
+
+        <!-- Boat Card 3: Public Ferry Padangbai <-> Lembar (Lombok) -->
+        <div class="rounded-3xl bg-sandIvory p-6 border border-slate-200/90 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="w-11 h-11 rounded-2xl bg-oceanDeep text-white flex items-center justify-center text-xl">⛴️</span>
+              <span class="px-3 py-1 rounded-full bg-white text-oceanDeep text-xs font-bold border border-slate-200" data-i18n="b3_tag">Public Ferry • 24 Hours</span>
+            </div>
+
+            <div>
+              <h3 class="font-display text-xl font-extrabold text-oceanDeep" data-i18n="b3_title">
+                Public Ferry: Padangbai ↔ Lembar (Lombok)
+              </h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="b3_desc">
+                Passenger &amp; vehicle ferry ticket assistance (motorbikes, private cars, foot passengers) plus harbor pickup/drop-off at Padangbai Ferry Pier.
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-200/80">
+              <span class="text-xs text-slate-500 block" data-i18n="b3_sub">Passengers &amp; Vehicles</span>
+              <div class="mt-0.5">
+                <span class="text-lg font-extrabold text-tealMarine" data-i18n="b3_price">Schedule &amp; Fare Confirmation via WhatsApp</span>
+              </div>
+              <span class="text-[11px] font-medium text-amberHarbor block mt-1" data-i18n="excl_tax_short">*Excludes local harbor tax / retribution</span>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal('Boat Ticket', 'From Padangbai Harbor', 'Public Ferry Padangbai <-> Lembar (Lombok) — Schedule & Fare Check')" class="w-full py-3.5 px-4 rounded-2xl bg-oceanDeep hover:bg-oceanMid text-white font-bold text-sm transition-colors">
+            <span data-i18n="btn_ferry">Check Ferry Schedule →</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Combo Banner: Taxi + Boat Ticket -->
+      <div class="mt-8 rounded-3xl bg-gradient-to-r from-oceanDeep to-oceanMid text-white p-6 sm:p-8 shadow-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <span class="inline-block px-3 py-1 rounded-full bg-tealMarine text-white text-[11px] font-extrabold uppercase tracking-wider" data-i18n="combo_tag">
+            Door-to-Boat Harbor Package
+          </span>
+          <h3 class="font-display text-xl sm:text-2xl font-extrabold" data-i18n="combo_title">
+            Combo: Private Harbor Taxi + Fast Boat / Ferry Ticket
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed" data-i18n="combo_desc">
+            Arrange both your Bali hotel/airport transfer and your boat ticket in one simple WhatsApp chat. Our Padangbai driver coordinates directly with your boat schedule.
+          </p>
+        </div>
+
+        <button type="button" onclick="openBookingModal('Combo Taxi + Boat Ticket', 'To Padangbai Harbor', 'Combo: Harbor Taxi + Boat Ticket')" class="w-full lg:w-auto shrink-0 px-6 py-4 rounded-2xl bg-tealMarine hover:bg-tealDark text-white font-bold text-sm shadow-md transition-colors">
+          <span data-i18n="combo_btn">Book Combo Package →</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 5. HOW IT WORKS ==================== -->
+  <section id="how-it-works" class="py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-12 space-y-2">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-tealMarine" data-i18n="how_eyebrow">Fast &amp; Direct</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-oceanDeep" data-i18n="how_title">How Booking Works</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 space-y-3">
+          <div class="w-10 h-10 rounded-2xl bg-oceanDeep text-white font-extrabold flex items-center justify-center">1</div>
+          <h3 class="font-display text-lg font-extrabold text-oceanDeep" data-i18n="step1_t">Choose Taxi, Boat, or Combo</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step1_d">
+            Click Book on your route, choose direction (From or To Padangbai), and enter your date, time, and passenger details.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 space-y-3">
+          <div class="w-10 h-10 rounded-2xl bg-oceanDeep text-white font-extrabold flex items-center justify-center">2</div>
+          <h3 class="font-display text-lg font-extrabold text-oceanDeep" data-i18n="step2_t">Send via WhatsApp</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step2_d">
+            Your structured booking summary opens directly in WhatsApp (+62 878-6517-5592) for instant confirmation from our Padangbai team.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 space-y-3">
+          <div class="w-10 h-10 rounded-2xl bg-tealMarine text-white font-extrabold flex items-center justify-center">3</div>
+          <h3 class="font-display text-lg font-extrabold text-oceanDeep" data-i18n="step3_t">Smooth Pier or Hotel Pickup</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step3_d">
+            A private AC car meets you right at Padangbai Harbor exit or your Bali hotel lobby on schedule.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. FOOTER ==================== -->
+  <footer class="bg-oceanDeep text-slate-300 pt-12 pb-24 sm:pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div class="space-y-1.5">
+          <span class="font-display text-xl font-extrabold text-white block">Libra Bali Vacation</span>
+          <p class="text-xs sm:text-sm text-slate-300" data-i18n="foot_base">
+            Base Location: Padangbai Harbor, Karangasem, Bali • Private AC Cars Available
+          </p>
+          <p class="text-xs text-amber-300" data-i18n="tax_notice">
+            Note: Prices above exclude local harbor tax / regional retribution (Belum termasuk tax / retribusi daerah).
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:items-end gap-1 shrink-0">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-teal-300" data-i18n="foot_wa">WhatsApp Harbor Dispatch</span>
+          <a href="https://wa.me/6287865175592" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-teal-300 transition-colors">
+            +62 878-6517-5592
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+        <p>&copy; <span id="year-now"></span> Libra Bali Vacation — Padangbai Harbor, Bali.</p>
+        <p data-i18n="foot_tag">Two-Way Harbor Taxi • Fast Boat &amp; Ferry Tickets</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP QUICK-CHAT BUTTON ==================== -->
+  <button
+    type="button"
+    onclick="openBookingModal('Private Taxi', 'From Padangbai Harbor', 'Ubud Central — IDR 450.000 / car')"
+    aria-label="WhatsApp Libra Bali Vacation"
+    class="wa-float fixed bottom-5 right-5 z-40 flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-4 py-3.5 rounded-full shadow-2xl border-2 border-white transition-transform hover:scale-105"
+  >
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 005.76 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.45-4.44 9.88-9.9 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+    <span class="text-xs sm:text-sm" data-i18n="float_wa">Chat on WhatsApp</span>
+  </button>
+
+  <!-- ==================== 7. INTERACTIVE BOOKING MODAL ==================== -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-slate-200 relative max-h-[92vh] overflow-y-auto">
+
+      <!-- Close Button -->
+      <button type="button" onclick="closeBookingModal()" aria-label="Close" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-sandWarm hover:bg-slate-200 text-slateInk font-bold flex items-center justify-center">
+        ✕
+      </button>
+
+      <!-- Modal Header -->
+      <div class="pr-8 mb-4">
+        <span class="text-[11px] font-extrabold uppercase tracking-wider text-tealMarine" data-i18n="mod_tag">Libra Bali Vacation • Padangbai Harbor</span>
+        <h3 id="modal-title" class="font-display text-xl sm:text-2xl font-extrabold text-oceanDeep mt-0.5" data-i18n="mod_title">Complete Your Booking</h3>
+        <p class="text-xs text-slate-500 mt-1" data-i18n="mod_sub">Sends your structured booking summary directly to WhatsApp +62 878-6517-5592.</p>
+      </div>
+
+      <!-- Tax Notice Inside Modal -->
+      <div class="mb-4 rounded-xl bg-amber-50 border border-amber-300/90 px-3.5 py-2.5 text-[11px] sm:text-xs font-semibold text-amber-950" data-i18n="tax_notice">
+        Note: Prices above exclude local harbor tax / regional retribution (Belum termasuk tax / retribusi daerah).
+      </div>
+
+      <form onsubmit="submitWhatsAppBooking(event)" class="space-y-4">
+
+        <!-- Service Type & Direction -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="fld-service" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_service">Service Type</label>
+            <select id="fld-service" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm font-semibold text-slateInk focus:outline-none focus:border-oceanDeep">
+              <option value="Private Taxi">Private Taxi (AC Car)</option>
+              <option value="Boat Ticket">Boat Ticket (Fast Boat / Ferry)</option>
+              <option value="Combo Taxi + Boat Ticket">Combo Taxi + Boat Ticket</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="fld-direction" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_dir">Direction</label>
+            <select id="fld-direction" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm font-semibold text-slateInk focus:outline-none focus:border-oceanDeep">
+              <option value="From Padangbai Harbor">From Padangbai Harbor</option>
+              <option value="To Padangbai Harbor">To Padangbai Harbor</option>
+              <option value="Round Trip">Round Trip</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Selected Route / Ticket -->
+        <div>
+          <label for="fld-route" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_route">Selected Route / Ticket</label>
+          <select id="fld-route" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm font-semibold text-slateInk focus:outline-none focus:border-oceanDeep">
+            <option value="Ubud Central — IDR 450.000 / car">Taxi: Ubud Central — IDR 450.000 / car</option>
+            <option value="North of Ubud (Tegallalang / Payangan / Sebatu) — IDR 500.000 / car">Taxi: North of Ubud (Tegallalang / Payangan / Sebatu) — IDR 500.000 / car</option>
+            <option value="Airport (DPS), Jimbaran, Legian & Kuta — IDR 550.000 / car">Taxi: Airport (DPS), Jimbaran, Legian &amp; Kuta — IDR 550.000 / car</option>
+            <option value="Seminyak & Canggu — IDR 600.000 / car">Taxi: Seminyak &amp; Canggu — IDR 600.000 / car</option>
+            <option value="Uluwatu / Pecatu / Bingin — IDR 750.000 / car">Taxi: Uluwatu / Pecatu / Bingin — IDR 750.000 / car</option>
+            <option value="Other Bali Areas (Sanur / Candidasa / Amed / Lovina) — Custom Quote">Taxi: Other Bali Areas (Sanur / Candidasa / Amed / Lovina) — Custom Quote</option>
+            <option value="Fast Boat Padangbai <-> Gili Islands & Bangsal Lombok — IDR 400.000 / person">Fast Boat: Padangbai ↔ Gili Islands &amp; Bangsal Lombok — IDR 400.000 / person</option>
+            <option value="Fast Boat Padangbai <-> Nusa Penida — IDR 350.000 / person">Fast Boat: Padangbai ↔ Nusa Penida — IDR 350.000 / person</option>
+            <option value="Public Ferry Padangbai <-> Lembar (Lombok) — Schedule & Fare Check">Public Ferry: Padangbai ↔ Lembar (Lombok) — Schedule &amp; Fare Check</option>
+            <option value="Combo: Harbor Taxi + Boat Ticket">Combo: Harbor Taxi + Boat Ticket</option>
+          </select>
+        </div>
+
+        <!-- Pickup / Drop-off Hotel or Area Detail -->
+        <div>
+          <label for="fld-hotel" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_hotel">Pickup / Drop-off Hotel or Area Detail</label>
+          <input id="fld-hotel" type="text" placeholder="e.g. Ubud Hotel name, DPS Airport Terminal, or Boat Operator" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm text-slateInk focus:outline-none focus:border-oceanDeep" />
+        </div>
+
+        <!-- Date & Estimated Boat/Pickup Time -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="fld-date" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_date">Date</label>
+            <input id="fld-date" type="date" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm text-slateInk focus:outline-none focus:border-oceanDeep" />
+          </div>
+          <div>
+            <label for="fld-time" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_time">Est. Boat / Pickup Time</label>
+            <input id="fld-time" type="time" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm text-slateInk focus:outline-none focus:border-oceanDeep" />
+          </div>
+        </div>
+
+        <!-- Number of Passengers & Luggage Notes -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="fld-pax" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_pax">Number of Passengers</label>
+            <input id="fld-pax" type="text" placeholder="e.g. 2 Adults, 1 Child" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm text-slateInk focus:outline-none focus:border-oceanDeep" />
+          </div>
+          <div>
+            <label for="fld-luggage" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1" data-i18n="lbl_luggage">Luggage Notes</label>
+            <input id="fld-luggage" type="text" placeholder="e.g. 2 large suitcases + backpacks" class="w-full px-3.5 py-3 rounded-2xl bg-sandIvory border border-slate-300 text-sm text-slateInk focus:outline-none focus:border-oceanDeep" />
+          </div>
+        </div>
+
+        <!-- Copy Confirmation Alert -->
+        <div id="copy-feedback" class="hidden p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold text-center" data-i18n="copy_ok">
+          ✓ Booking message copied! You can paste it directly into WhatsApp.
+        </div>
+
+        <!-- Submit & Copy Fallback Buttons -->
+        <div class="pt-1 flex flex-col sm:flex-row gap-2.5">
+          <button type="submit" class="flex-1 py-3.5 px-5 rounded-2xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-sm shadow-md transition-colors flex items-center justify-center gap-2">
+            <span data-i18n="btn_send_wa">Send via WhatsApp</span>
+            <span>↗</span>
+          </button>
+          <button type="button" onclick="copyBookingMessage()" class="py-3.5 px-4 rounded-2xl bg-sandWarm hover:bg-slate-200 text-slateInk font-bold text-xs sm:text-sm transition-colors" data-i18n="btn_copy">
+            Copy Message
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT: BILINGUAL ENGINE & WHATSAPP DISPATCH ==================== -->
+  <script>
+    const WHATSAPP_NUMBER = '6287865175592';
+    let currentLang = 'en';
+
+    const translations = {
+      en: {
+        nav_sub: 'Padangbai Harbor • Private AC Cars',
+        nav_taxi: 'Harbor Taxi Rates',
+        nav_boats: 'Fast Boat & Ferry',
+        nav_how: 'How It Works',
+        hero_badge: 'Padangbai Harbor Base • Private AC Cars Ready',
+        hero_title: 'Padangbai Harbor Private Taxi & Fast Boat Tickets',
+        hero_desc: 'Direct two-way private car transfers between Padangbai Harbor and all major destinations across Bali—plus fast, reliable Fast Boat & Ferry ticket bookings to Gili Islands, Lombok, and Nusa Penida.',
+        cta_taxi: 'View Harbor Taxi Rates',
+        cta_boat: 'Fast Boat & Ferry Tickets',
+        pillar_1: 'Private AC Cars at Port',
+        pillar_2: 'Two-Way Bali Transfers',
+        pillar_3: 'Gili, Lombok & Penida Boats',
+        disp_tag: 'Padangbai Port Dispatch',
+        disp_title: 'Direct Pier Pickup & Drop-off',
+        disp_status: '● Ready Daily',
+        disp_box1_t: 'Padangbai ↔ All Bali Areas',
+        disp_box1_d: 'Ubud, Airport (DPS), Kuta, Legian, Jimbaran, Seminyak, Canggu, Uluwatu & all Bali.',
+        disp_box2_t: 'Fast Boat & Public Ferry',
+        disp_box2_d: 'Gili Trawangan, Gili Air, Gili Meno, Bangsal, Nusa Penida & Lembar Ferry.',
+        disp_btn: 'Instant Booking via WhatsApp',
+        sec1_eyebrow: 'Private AC Cars • Two-Way Harbor Transfers',
+        sec1_title: 'Private Taxi Rates (Padangbai ↔ Bali Areas)',
+        sec1_desc: 'Valid for either direction: arriving at Padangbai Pier to your hotel/airport, or pickup from your hotel/airport straight to Padangbai Harbor. Price is per private AC car (one-way).',
+        tax_notice: 'Note: Prices above exclude local harbor tax / regional retribution (Belum termasuk tax / retribusi daerah).',
+        badge_twoway: 'Two-Way • Per Car',
+        badge_popular: 'Popular • Two-Way',
+        badge_custom: 'All Bali • Custom',
+        car_cap: 'Private AC Car + Luggage',
+        one_way_car: 'One-way private car',
+        per_car: '/ car',
+        custom_lbl: 'Direct harbor rate',
+        excl_tax_short: '*Excludes local harbor tax / retribution',
+        r1_title: 'Padangbai ↔ Ubud Central',
+        r1_sub: 'Direct door-to-pier • Central Ubud hotels & villas',
+        r2_title: 'Padangbai ↔ North of Ubud',
+        r2_sub: 'Tegallalang, Payangan, Sebatu & Kedewatan resorts',
+        r3_title: 'Padangbai ↔ Airport (DPS), Jimbaran, Legian & Kuta',
+        r3_sub: 'Direct Ngurah Rai Airport terminals & South Bali hotels',
+        r4_title: 'Padangbai ↔ Seminyak & Canggu',
+        r4_sub: 'Includes Kerobokan, Petitenget, Berawa, Batu Bolong & Pererenan',
+        r5_title: 'Padangbai ↔ Uluwatu / Pecatu / Bingin',
+        r5_sub: 'South Bukit Peninsula, Padang-Padang, Balangan & Ungasan',
+        r6_title: 'Padangbai ↔ Other Bali Areas',
+        r6_sub: 'Sanur, Candidasa, Amed, Tulamben, Lovina, Kintamani & Gilimanuk',
+        r6_price: 'Custom Quote via WhatsApp',
+        btn_book_taxi: 'Book Taxi',
+        btn_quote: 'Ask Rate via WhatsApp',
+        sec2_eyebrow: 'Padangbai Harbor Ticket Desk',
+        sec2_title: 'Fast Boat & Ferry Tickets (From / To Padangbai)',
+        sec2_desc: 'Book your sea crossing directly through our Padangbai team. Message us on WhatsApp to confirm departure times, live seat availability, and optional pier pickup/drop-off.',
+        b1_tag: 'Fast Boat • Daily',
+        b1_title: 'Fast Boat: Padangbai ↔ Gili Islands & Bangsal (Lombok)',
+        b1_desc: 'Direct fast boat crossings between Padangbai Harbor and Gili Trawangan, Gili Air, Gili Meno, or Bangsal Harbor (Lombok).',
+        b2_tag: 'Fast Boat • Daily',
+        b2_title: 'Fast Boat: Padangbai ↔ Nusa Penida',
+        b2_desc: 'Convenient fast boat crossing connecting Padangbai Harbor and Nusa Penida—ideal for travelers coming from East Bali or Gili/Lombok.',
+        b3_tag: 'Public Ferry • 24 Hours',
+        b3_title: 'Public Ferry: Padangbai ↔ Lembar (Lombok)',
+        b3_desc: 'Passenger & vehicle ferry ticket assistance (motorbikes, private cars, foot passengers) plus harbor pickup/drop-off at Padangbai Ferry Pier.',
+        b3_sub: 'Passengers & Vehicles',
+        b3_price: 'Schedule & Fare Confirmation via WhatsApp',
+        ticket_rate: 'One-way ticket',
+        per_person: '/ person',
+        btn_book_boat: 'Book Boat Ticket →',
+        btn_ferry: 'Check Ferry Schedule →',
+        combo_tag: 'Door-to-Boat Harbor Package',
+        combo_title: 'Combo: Private Harbor Taxi + Fast Boat / Ferry Ticket',
+        combo_desc: 'Arrange both your Bali hotel/airport transfer and your boat ticket in one simple WhatsApp chat. Our Padangbai driver coordinates directly with your boat schedule.',
+        combo_btn: 'Book Combo Package →',
+        how_eyebrow: 'Fast & Direct',
+        how_title: 'How Booking Works',
+        step1_t: 'Choose Taxi, Boat, or Combo',
+        step1_d: 'Click Book on your route, choose direction (From or To Padangbai), and enter your date, time, and passenger details.',
+        step2_t: 'Send via WhatsApp',
+        step2_d: 'Your structured booking summary opens directly in WhatsApp (+62 878-6517-5592) for instant confirmation from our Padangbai team.',
+        step3_t: 'Smooth Pier or Hotel Pickup',
+        step3_d: 'A private AC car meets you right at Padangbai Harbor exit or your Bali hotel lobby on schedule.',
+        foot_base: 'Base Location: Padangbai Harbor, Karangasem, Bali • Private AC Cars Available',
+        foot_wa: 'WhatsApp Harbor Dispatch',
+        foot_tag: 'Two-Way Harbor Taxi • Fast Boat & Ferry Tickets',
+        float_wa: 'Chat on WhatsApp',
+        mod_tag: 'Libra Bali Vacation • Padangbai Harbor',
+        mod_title: 'Complete Your Booking',
+        mod_sub: 'Sends your structured booking summary directly to WhatsApp +62 878-6517-5592.',
+        lbl_service: 'Service Type',
+        lbl_dir: 'Direction',
+        lbl_route: 'Selected Route / Ticket',
+        lbl_hotel: 'Pickup / Drop-off Hotel or Area Detail',
+        lbl_date: 'Date',
+        lbl_time: 'Est. Boat / Pickup Time',
+        lbl_pax: 'Number of Passengers',
+        lbl_luggage: 'Luggage Notes',
+        copy_ok: '✓ Booking message copied! You can paste it directly into WhatsApp.',
+        btn_send_wa: 'Send via WhatsApp',
+        btn_copy: 'Copy Message'
+      },
+      id: {
+        nav_sub: 'Pelabuhan Padangbai • Mobil AC',
+        nav_taxi: 'Tarif Taksi Pelabuhan',
+        nav_boats: 'Tiket Fast Boat & Ferry',
+        nav_how: 'Cara Pemesanan',
+        hero_badge: 'Berbasis di Pelabuhan Padangbai • Mobil Privat AC Siap',
+        hero_title: 'Taksi Pelabuhan Padangbai & Tiket Fast Boat / Ferry',
+        hero_desc: 'Layanan antar-jemput mobil privat 2 arah antara Pelabuhan Padangbai dan seluruh area utama di Bali—serta pemesanan tiket Fast Boat & Ferry ke Gili, Lombok, dan Nusa Penida.',
+        cta_taxi: 'Lihat Tarif Taksi Pelabuhan',
+        cta_boat: 'Tiket Fast Boat & Ferry',
+        pillar_1: 'Mobil Privat AC di Pelabuhan',
+        pillar_2: 'Antar-Jemput 2 Arah Bali',
+        pillar_3: 'Kapal Gili, Lombok & Penida',
+        disp_tag: 'Pangkalan Pelabuhan Padangbai',
+        disp_title: 'Jemput & Antar Langsung di Dermaga',
+        disp_status: '● Siap Setiap Hari',
+        disp_box1_t: 'Padangbai ↔ Seluruh Area Bali',
+        disp_box1_d: 'Ubud, Bandara (DPS), Kuta, Legian, Jimbaran, Seminyak, Canggu, Uluwatu & area lainnya.',
+        disp_box2_t: 'Fast Boat & Ferry Penyeberangan',
+        disp_box2_d: 'Gili Trawangan, Gili Air, Gili Meno, Bangsal, Nusa Penida & Ferry Lembar.',
+        disp_btn: 'Pesan Cepat via WhatsApp',
+        sec1_eyebrow: 'Mobil Privat AC • Antar-Jemput 2 Arah',
+        sec1_title: 'Tarif Taksi Privat (Padangbai ↔ Area Bali)',
+        sec1_desc: 'Berlaku untuk kedua arah: tiba di Dermaga Padangbai menuju hotel/bandara, atau jemput dari hotel/bandara menuju Pelabuhan Padangbai. Tarif berlaku per mobil privat (sekali jalan).',
+        tax_notice: 'Catatan: Harga di atas belum termasuk tax / retribusi daerah (Excludes local harbor tax / regional retribution).',
+        badge_twoway: '2 Arah • Per Mobil',
+        badge_popular: 'Populer • 2 Arah',
+        badge_custom: 'Seluruh Bali • Custom',
+        car_cap: 'Mobil Privat AC + Bagasi',
+        one_way_car: 'Sekali jalan per mobil privat',
+        per_car: '/ mobil',
+        custom_lbl: 'Tarif langsung pelabuhan',
+        excl_tax_short: '*Belum termasuk tax / retribusi daerah',
+        r1_title: 'Padangbai ↔ Ubud Central',
+        r1_sub: 'Langsung dermaga ke hotel/vila pusat Ubud',
+        r2_title: 'Padangbai ↔ North of Ubud',
+        r2_sub: 'Tegallalang, Payangan, Sebatu & area Kedewatan',
+        r3_title: 'Padangbai ↔ Bandara (DPS), Jimbaran, Legian & Kuta',
+        r3_sub: 'Terminal Bandara Ngurah Rai & hotel Bali Selatan',
+        r4_title: 'Padangbai ↔ Seminyak & Canggu',
+        r4_sub: 'Termasuk Kerobokan, Petitenget, Berawa, Batu Bolong & Pererenan',
+        r5_title: 'Padangbai ↔ Uluwatu / Pecatu / Bingin',
+        r5_sub: 'Bukit Selatan, Padang-Padang, Balangan & Ungasan',
+        r6_title: 'Padangbai ↔ Area Bali Lainnya',
+        r6_sub: 'Sanur, Candidasa, Amed, Tulamben, Lovina, Kintamani & Gilimanuk',
+        r6_price: 'Tanya Tarif via WhatsApp',
+        btn_book_taxi: 'Pesan Taksi',
+        btn_quote: 'Tanya Tarif via WhatsApp',
+        sec2_eyebrow: 'Loket Tiket Pelabuhan Padangbai',
+        sec2_title: 'Tiket Fast Boat & Ferry (Dari / Ke Padangbai)',
+        sec2_desc: 'Pesan tiket penyeberangan laut langsung lewat tim Padangbai kami. Hubungi WhatsApp untuk konfirmasi jam keberangkatan, ketersediaan kursi, serta opsi antar-jemput dermaga.',
+        b1_tag: 'Fast Boat • Setiap Hari',
+        b1_title: 'Fast Boat: Padangbai ↔ Gili Islands & Bangsal (Lombok)',
+        b1_desc: 'Penyeberangan fast boat langsung antara Pelabuhan Padangbai dan Gili Trawangan, Gili Air, Gili Meno, atau Pelabuhan Bangsal (Lombok).',
+        b2_tag: 'Fast Boat • Setiap Hari',
+        b2_title: 'Fast Boat: Padangbai ↔ Nusa Penida',
+        b2_desc: 'Penyeberangan fast boat praktis menghubungkan Pelabuhan Padangbai dan Nusa Penida—cocok bagi wisatawan dari Bali Timur atau Gili/Lombok.',
+        b3_tag: 'Ferry Umum • 24 Jam',
+        b3_title: 'Ferry Umum: Padangbai ↔ Lembar (Lombok)',
+        b3_desc: 'Bantuan tiket ferry penumpang & kendaraan (motor, mobil pribadi, pejalan kaki) serta antar-jemput di Dermaga Ferry Padangbai.',
+        b3_sub: 'Penumpang & Kendaraan',
+        b3_price: 'Konfirmasi Jadwal & Tarif via WhatsApp',
+        ticket_rate: 'Tiket sekali jalan',
+        per_person: '/ orang',
+        btn_book_boat: 'Pesan Tiket Kapal →',
+        btn_ferry: 'Cek Jadwal Ferry →',
+        combo_tag: 'Paket Praktis Sampai Dermaga',
+        combo_title: 'Combo: Taksi Pelabuhan + Tiket Fast Boat / Ferry',
+        combo_desc: 'Atur antar-jemput hotel/bandara Bali sekaligus tiket kapal Anda dalam satu kali chat WhatsApp. Driver Padangbai kami menyesuaikan langsung dengan jadwal kapal Anda.',
+        combo_btn: 'Pesan Paket Combo →',
+        how_eyebrow: 'Cepat & Langsung',
+        how_title: 'Cara Pemesanan',
+        step1_t: 'Pilih Taksi, Kapal, atau Combo',
+        step1_d: 'Klik Pesan pada rute pilihan Anda, pilih arah (Dari atau Ke Padangbai), lalu isi tanggal, jam, dan jumlah penumpang.',
+        step2_t: 'Kirim via WhatsApp',
+        step2_d: 'Ringkasan pesanan otomatis terbuka di WhatsApp (+62 878-6517-5592) untuk konfirmasi cepat dari tim Padangbai kami.',
+        step3_t: 'Penjemputan Tepat Waktu',
+        step3_d: 'Mobil privat AC kami siap menjemput di pintu keluar Pelabuhan Padangbai atau lobi hotel Anda.',
+        foot_base: 'Lokasi Pangkalan: Pelabuhan Padangbai, Karangasem, Bali • Tersedia Mobil Privat AC',
+        foot_wa: 'WhatsApp Admin Pelabuhan',
+        foot_tag: 'Taksi Pelabuhan 2 Arah • Tiket Fast Boat & Ferry',
+        float_wa: 'Chat WhatsApp',
+        mod_tag: 'Libra Bali Vacation • Pelabuhan Padangbai',
+        mod_title: 'Lengkapi Detail Pemesanan',
+        mod_sub: 'Mengirimkan ringkasan pesanan rapi langsung ke WhatsApp +62 878-6517-5592.',
+        lbl_service: 'Jenis Layanan',
+        lbl_dir: 'Arah Perjalanan',
+        lbl_route: 'Rute / Tiket Dipilih',
+        lbl_hotel: 'Detail Hotel / Area Jemput atau Antar',
+        lbl_date: 'Tanggal',
+        lbl_time: 'Estimasi Jam Kapal / Jemput',
+        lbl_pax: 'Jumlah Penumpang',
+        lbl_luggage: 'Catatan Bagasi / Koper',
+        copy_ok: '✓ Pesan pesanan berhasil disalin! Silakan tempel di WhatsApp.',
+        btn_send_wa: 'Kirim via WhatsApp',
+        btn_copy: 'Salin Pesan'
+      }
+    };
+
+    // Switch active UI language between English ('en') and Indonesian ('id')
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      const btnEn = document.getElementById('btn-en');
+      const btnId = document.getElementById('btn-id');
+
+      if (lang === 'en') {
+        btnEn.className = 'px-2.5 sm:px-3 py-1 rounded-full text-xs font-extrabold transition-all bg-oceanDeep text-white shadow-xs';
+        btnId.className = 'px-2.5 sm:px-3 py-1 rounded-full text-xs font-extrabold transition-all text-slate-600 hover:text-oceanDeep';
+      } else {
+        btnId.className = 'px-2.5 sm:px-3 py-1 rounded-full text-xs font-extrabold transition-all bg-oceanDeep text-white shadow-xs';
+        btnEn.className = 'px-2.5 sm:px-3 py-1 rounded-full text-xs font-extrabold transition-all text-slate-600 hover:text-oceanDeep';
+      }
+
+      const dict = translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+    }
+
+    // Open booking modal pre-populated with chosen service, direction, and route/ticket
+    function openBookingModal(serviceType, direction, routeValue) {
+      const modal = document.getElementById('booking-modal');
+      const selService = document.getElementById('fld-service');
+      const selDir = document.getElementById('fld-direction');
+      const selRoute = document.getElementById('fld-route');
+      document.getElementById('copy-feedback').classList.add('hidden');
+
+      for (let i = 0; i < selService.options.length; i++) {
+        if (selService.options[i].value === serviceType) {
+          selService.selectedIndex = i;
+          break;
+        }
+      }
+
+      for (let i = 0; i < selDir.options.length; i++) {
+        if (selDir.options[i].value === direction) {
+          selDir.selectedIndex = i;
+          break;
+        }
+      }
+
+      for (let i = 0; i < selRoute.options.length; i++) {
+        if (selRoute.options[i].value === routeValue) {
+          selRoute.selectedIndex = i;
+          break;
+        }
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Close booking modal and restore scroll
+    function closeBookingModal() {
+      const modal = document.getElementById('booking-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modal when clicking outside the dialog card
+    document.getElementById('booking-modal').addEventListener('click', function (e) {
+      if (e.target === this) {
+        closeBookingModal();
+      }
+    });
+
+    // Build structured WhatsApp booking text in active language
+    function generateWhatsAppMessage() {
+      const service = document.getElementById('fld-service').value;
+      const direction = document.getElementById('fld-direction').value;
+      const route = document.getElementById('fld-route').value;
+      const hotel = document.getElementById('fld-hotel').value.trim();
+      const date = document.getElementById('fld-date').value;
+      const time = document.getElementById('fld-time').value;
+      const pax = document.getElementById('fld-pax').value.trim();
+      const luggage = document.getElementById('fld-luggage').value.trim();
+
+      const lines = [];
+      if (currentLang === 'id') {
+        lines.push('Halo *Libra Bali Vacation (Padangbai Harbor)*! Saya ingin melakukan pemesanan:');
+        lines.push('');
+        lines.push(`• *Layanan:* ${service}`);
+        lines.push(`• *Arah:* ${direction}`);
+        lines.push(`• *Rute / Tiket:* ${route}`);
+        if (hotel) lines.push(`• *Hotel / Area Jemput-Antar:* ${hotel}`);
+        if (date) lines.push(`• *Tanggal:* ${date}`);
+        if (time) lines.push(`• *Estimasi Jam Kapal / Jemput:* ${time}`);
+        if (pax) lines.push(`• *Jumlah Penumpang:* ${pax}`);
+        if (luggage) lines.push(`• *Catatan Bagasi:* ${luggage}`);
+        lines.push('');
+        lines.push('_Catatan: Harga di atas belum termasuk tax / retribusi daerah._');
+        lines.push('Mohon konfirmasi ketersediaan & detail penjemputan. Terima kasih!');
+      } else {
+        lines.push('Hello *Libra Bali Vacation (Padangbai Harbor)*! I would like to book:');
+        lines.push('');
+        lines.push(`• *Service:* ${service}`);
+        lines.push(`• *Direction:* ${direction}`);
+        lines.push(`• *Route / Ticket:* ${route}`);
+        if (hotel) lines.push(`• *Hotel / Area Detail:* ${hotel}`);
+        if (date) lines.push(`• *Date:* ${date}`);
+        if (time) lines.push(`• *Est. Boat / Pickup Time:* ${time}`);
+        if (pax) lines.push(`• *Passengers:* ${pax}`);
+        if (luggage) lines.push(`• *Luggage Notes:* ${luggage}`);
+        lines.push('');
+        lines.push('_Note: Prices above exclude local harbor tax / regional retribution (Belum termasuk tax / retribusi daerah)._');
+        lines.push('Please confirm availability and pickup details. Thank you!');
+      }
+
+      return lines.join('\n');
+    }
+
+    // Open WhatsApp chat with encoded booking message
+    function submitWhatsAppBooking(event) {
+      event.preventDefault();
+      try {
+        const message = generateWhatsAppMessage();
+        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      } catch (err) {
+        // Fallback if window.open is restricted by browser context
+      }
+    }
+
+    // Copy booking text using execCommand fallback for embedded/iframe safety
+    function copyBookingMessage() {
+      const message = generateWhatsAppMessage();
+      const textarea = document.createElement('textarea');
+      textarea.value = message;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        document.getElementById('copy-feedback').classList.remove('hidden');
+      } catch (err) {
+        // Ignore clipboard failure silently
+      }
+      document.body.removeChild(textarea);
+    }
+
+    document.getElementById('year-now').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+```
